@@ -52,3 +52,20 @@ const filteredMaterials = useMemo(() => {
       (!semesterFilter || item.semester === semesterFilter)
   );
 }, [materials, searchQuery, semesterFilter]);
+'''
+
+### Protecting Shared Connections (The Singleton Pattern)
+Because students are constantly uploading notes, saving courses, and submitting reports, our backend talks to the database on almost every action. Opening a brand-new database connection for every single request would quickly overload the server during busy exam weeks. To avoid that, modern full-stack apps use the **Singleton pattern**—making sure only one shared database client instance is created and reused across requests.
+
+### Reusable UI Building Blocks (The Composite Pattern)
+Across Mānoa Notes Exchange—from the *Find / Share / Rate* cards on the landing page to individual study guide cards inside a search result list—our interface uses the **Composite pattern**. By building self-contained card components with consistent props and layouts, we can treat a single study guide card and a whole grid of course resources the exact same way, making the site easy for students to navigate and simple for us to expand.
+
+## Leaving Better Notes for the Next Team
+
+Building Mānoa Notes Exchange reinforced a lesson that applies just as much to software engineering as it does to surviving tough classes: great work rarely comes from starting completely from zero.
+
+Uploading clear notes and guides to Mānoa Notes Exchange helps the next group of UH students start ahead instead of getting stuck on the same roadblocks. Using established design patterns does the exact same thing in code—turning messy one-off fixes into clean, readable software that future teammates can easily understand and build on.
+
+---
+
+*AI Disclosure: I used Gemini to assist with grammar and phrasing throughout this essay. All ideas, project descriptions, and architectural examples reflect my own work on Mānoa Notes Exchange.*
