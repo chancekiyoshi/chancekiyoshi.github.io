@@ -68,4 +68,6 @@ Uploading clear notes and guides to Mānoa Notes Exchange helps the next group o
 
 ---
 
-*AI Disclosure: I used Gemini to assist with grammar and phrasing throughout this essay. All ideas, project descriptions, and architectural examples reflect my own work on Mānoa Notes Exchange.*
+---
+
+*AI Disclosure: I used Gemini to assist with grammar and phrasing throughout this essay. All ideas, project descriptions, and architectural examples reflect the work my team and I built on Mānoa Notes Exchange.*
