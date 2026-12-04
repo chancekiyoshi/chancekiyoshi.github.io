@@ -11,6 +11,7 @@ labels:
 summary: "Just like coding camps and tutorials turn tough coursework into repeatable workflows, software design patterns give developers battle-tested blueprints for building reliable applications."
 ---
 
+<img width="650px" class="rounded mx-auto d-block" src="../img/design-patterns-diagram.jpg" alt="Diagram illustrating MVC, Observer, Singleton, and Composite design patterns">
 
 ## The First Day of a Tough Class
 
