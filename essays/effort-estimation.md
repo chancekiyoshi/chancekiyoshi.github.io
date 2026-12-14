@@ -38,4 +38,19 @@ My two M2 tasks went in opposite directions:
 
 ## Milestone 3: Familiar Patterns vs. Hidden Complexity
 
-By **Milestone 3 (M3)**, my estimates for tasks I had done variations of before became super accurate. Building *Admin adds courses* (`#34`) followed almost the same pattern as my M2 offerings feature, so my **2.0-hour** estimate matched my **2.
+By **Milestone 3 (M3)**, my estimates for tasks I had done variations of before became super accurate. Building *Admin adds courses* (`#34`) followed almost the same pattern as my M2 offerings feature, so my **2.0-hour** estimate matched my **2.0-hour** actual time. Writing *Playwright tests for the remaining pages and forms* (`#55`) also hit **2.0 hours** right on target because I already knew how our test setup and locators behaved.
+
+Where I got tripped up in M3 was underestimating tasks that looked simple on the surface:
+
+* **Non-Coding Tasks Still Add Up (`#53`):** Adding real study materials and cleaning out test entries involved **zero code**, so I figured **1.0 hour** would be plenty. It ended up taking **1.8 hours**. Putting together four real UH Mānoa study guides (`ICS 311`, `ICS 111`, `ENG 100`, `MATH 241`), setting Google Drive permissions, waiting on a prerequisite issue (`#48`), and double-checking the live site took almost twice as long as I planned.
+* **The Biggest Surprise (`#64`):** Letting users *edit their own uploaded materials* was by far my biggest underestimate of the project. I originally guessed **1.0 hour** (45 minutes coding, 15 minutes non-coding), thinking it would just be a quick tweak to our upload form. Instead, it took **5.5 hours** (3.5 coding, 2.0 non-coding). Building a pre-filled modal on the Profile page (`MyUploadsCard`), writing the `editMaterial` server action with ownership checks (`material.uploaderId === currentUser.id`), revalidating Next.js cache paths (`/profile` and `/courses/[id]`), and fixing strict Playwright selectors so tests looked specifically inside the Uploads list turned out to be way more involved than a simple form update.
+
+## What I'm Taking Away From This
+
+Overall, across M2 and M3, I estimated **10.5 hours** and actually spent **15.05 hours**—and almost all of that extra time came from `#64`. 
+
+Using AI tools definitely helped me move faster on routine work like drafting guides, scaffolding server actions, and setting up Playwright boilerplate. At the same time, AI couldn't skip the real debugging work, like tracking down cache revalidation bugs or fixing strict test locators. The biggest lesson I'm taking into future projects is to always track time from day one—even during setup—and to never treat a full-stack feature with database edits, permissions, and end-to-end tests like a quick 1-hour UI change.
+
+---
+
+*Note: AI assistance (Google Gemini) was used to help grammatical errors and edit the structure of this essay.*
