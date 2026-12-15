@@ -83,3 +83,5 @@ Looking ahead, I think AI will become a standard part of software engineering ed
 ## VIII. Conclusion
 
 To conclude, I never thought AI would become such a major part of how I learn, write, and code when I first started studying computer information systems back in 2018. Throughout ICS 314, Gemini helped me bridge language barriers, understand unfamiliar frameworks, and troubleshoot bugs faster, while also teaching me the limits of relying on AI for complex testing. For future students and courses, my biggest recommendation is to treat AI like a tutor: ask it to explain *why* things work, use it to get unstuck, and always verify its answers yourself so you still grow into a confident software engineer.
+
+*Note: Google Gemini was used to assist in brainstorming, organizing, and polishing the grammar and clarity of this essay based on my personal notes and experiences in ICS 314.*
