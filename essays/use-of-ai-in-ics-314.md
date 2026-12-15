@@ -12,6 +12,8 @@ labels:
   - Reflection
 ---
 
+<img class="img-fluid" src="../img/wowAI.jpeg" alt="AI">
+
 ## I. Introduction
 
 It is wild to think that we are living in a time where AI is used for almost everything. When I started college back in 2018 for an Associate's Degree in Computer Information Systems, we did not use AI at all—it wasn't even a thing at the time. Comparing how I did homework and research back then to now, everything feels right in front of you instead of having to click through dozens of websites just to find one solution to debug a block of code. In software engineering and education today, AI has completely changed how students learn and troubleshoot. Lately, I have been using Gemini for everything from polishing my grammar and indulging my curiosity—looking up topics like Hawaiian history, the history of the American Mafia, Bonnie and Clyde, Joplin, Missouri (where I was born), and the population of my home country, Micronesia—to helping me understand my code in ICS 314 by explaining why a block of code isn't working and what steps I should take to fix it.
