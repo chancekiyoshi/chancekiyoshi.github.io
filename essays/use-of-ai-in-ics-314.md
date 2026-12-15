@@ -1,7 +1,7 @@
 ---
 layout: essay
 type: essay
-title: "Reflect on Your Use of AI in ICS 314"
+title: "From 2018 to Gemini: How AI Shaped My Learning in ICS 314"
 # All dates must be YYYY-MM-DD format!
 date: 2026-12-14
 published: true
