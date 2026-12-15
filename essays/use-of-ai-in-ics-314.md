@@ -12,7 +12,7 @@ labels:
   - Reflection
 ---
 
-<img class="img-fluid" src="../img/wowAI.jpeg" alt="AI">
+<img class="img-fluid rounded mx-auto d-block" width="500px" src="../img/wowAI.jpeg" alt="AI helping with software engineering">
 
 ## I. Introduction
 
