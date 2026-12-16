@@ -1,7 +1,7 @@
 ---
 layout: project
 type: project
-image: img/mExchangeLogo.png
+image: img/MSNElogo.png
 title: "Mānoa Notes Exchange"
 date: 2026
 published: true
