@@ -16,7 +16,7 @@ labels:
 summary: "A full-stack study material sharing platform for UH Mānoa students where I built admin management workflows, user upload editing, documentation, and end-to-end Playwright test coverage across three milestones."
 ---
 
-<img class="img-fluid" src="../img/mExchangeLogo.png" alt="Mānoa Notes Exchange logo">
+<img class="img-fluid" src="../img/manoaNotesExchange.png" alt="Mānoa Notes Exchange landing page">
 
 ## Project Overview
 
@@ -43,4 +43,13 @@ Working within an **Issue Driven Project Management (IDPM)** workflow, I owned n
 Coming into ICS 314, I was initially nervous about working on a large collaborative codebase, especially since English is not my first language and many of the full-stack tools were brand new to me. Building **Mānoa Notes Exchange** across three milestones turned that early hesitation into genuine confidence as a software engineer:
 
 * **Full-Stack Ownership & Server-Side Security:** Working on admin forms (`#31`, `#34`) and material editing (`#64`) taught me how the frontend and backend fit together in Next.js and Prisma. More importantly, I learned that client-side form checks alone are never enough—the server must independently verify session identity, `ADMIN` roles, and record ownership (`material.uploaderId === currentUser.id`) before writing to PostgreSQL or revalidating cached pages.
-* **Issue Driven Project Management & Coding Standards:** Breaking our milestones into small, well-defined GitHub issues kept all five teammates aligned without overwriting each other's work. Following strict Airbnb ESLint rules and branch-per-issue workflows made
+* **Issue Driven Project Management & Coding Standards:** Breaking our milestones into small, well-defined GitHub issues kept all five teammates aligned without overwriting each other's work. Following strict Airbnb ESLint rules and branch-per-issue workflows made reading my teammates' pull requests and merging features into `main` much smoother.
+* **Testing Real Environments & Using AI Responsibly:** Writing Playwright tests taught me how cached browser state and seeded Prisma databases behave in automated CI pipelines. Throughout the project, I used Google Gemini as a tutor—breaking down complex issue requirements into plain English and understanding unfamiliar Prisma queries and `revalidatePath` calls—while learning firsthand that automated tests still require careful manual debugging and teamwork to verify real application behavior.
+
+---
+
+## Links
+
+* **Project Home Page & Documentation:** [manoa-notes-exchange.github.io](https://manoa-notes-exchange.github.io)
+* **Source Code:** [github.com/manoa-notes-exchange](https://github.com/manoa-notes-exchange)
+* **Live Application:** [manoa-notes-exchange.vercel.app](https://manoa-notes-exchange.vercel.app)
