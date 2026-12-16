@@ -6,42 +6,98 @@
     "email": "kiyoshichance@gmail.com",
     "phone": "808-509-5089",
     "website": "https://chancekiyoshi.github.io",
-    "summary": "I am studying for a B.S. in Computer Science in the Department of Information and Computer Sciences at the University of Hawaii. I expect to graduate in Fall, 2027.",
-    "location": { "address": "", "postalCode": "96822", "city": "Honolulu", "countryCode": "USA", "region": "Hawaii" },
+    "summary": "I am studying for a B.S. in Computer Science (Security Science Track) in the Department of Information and Computer Sciences at the University of Hawaii at Manoa. I expect to graduate in Fall, 2027.",
+    "location": {
+      "address": "",
+      "postalCode": "96822",
+      "city": "Honolulu",
+      "countryCode": "USA",
+      "region": "Hawaii"
+    },
     "profiles": [
-      { "network": "github", "username": "chancekiyoshi", "url": "http://github.com/chancekiyoshi" },
-      { "network": "linkedin", "username": "chancekiyoshi", "url": "http://linkedin.com/in/chance-kiyoshi" }
+      {
+        "network": "github",
+        "username": "chancekiyoshi",
+        "url": "http://github.com/chancekiyoshi"
+      },
+      {
+        "network": "linkedin",
+        "username": "chancekiyoshi",
+        "url": "http://linkedin.com/in/chance-kiyoshi"
+      }
     ]
   },
   "interests": [
-    { "name": "Networking" },
-    { "name": "Cybersecurity" },
-    { "name": "Computer Hardware" },
-    { "name": "Operating Systems" },
-    { "name": "Typescript" }
+    {
+      "name": "Networking"
+    },
+    {
+      "name": "Cybersecurity"
+    },
+    {
+      "name": "Computer Hardware"
+    },
+    {
+      "name": "Operating Systems"
+    },
+    {
+      "name": "TypeScript"
+    }
   ],
   "skills": [
     {
       "name": "Languages and Frameworks",
-      "keywords": [ "Java", "Javascript", "TypeScript", "GitHub" ]
+      "keywords": [
+        "Java",
+        "JavaScript",
+        "TypeScript",
+        "GitHub"
+      ]
     },
     {
       "name": "Toolsets/OS",
-      "keywords": [ "MacOS", "Ubuntu", "Git/GitHub"]
+      "keywords": [
+        "macOS",
+        "Ubuntu",
+        "Linux",
+        "Windows 10/11",
+        "Windows Server",
+        "Command Prompt",
+        "Git/GitHub"
+      ]
+    },
+    {
+      "name": "Networking & Security",
+      "keywords": [
+        "TCP/IP",
+        "DNS/DHCP",
+        "Wi-Fi/LAN Troubleshooting",
+        "Endpoint Security & Access Policies",
+        "Hardware/Software Imaging"
+      ]
+    },
+    {
+      "name": "IT Operations & Support",
+      "keywords": [
+        "Tier 1/Tier 2 Technical Support",
+        "Ticketing & Incident Documentation",
+        "Server Maintenance",
+        "Hardware & Electronic Repair"
+      ]
     }
   ],
   "education": [
     {
       "institution": "University of Hawaii, Honolulu, HI",
-      "area": "Computer Science (expected Fall, 2027)",
+      "area": "Computer Science — Security Science Track (expected Fall, 2027)",
       "studyType": "B.S.",
       "startDate": "2023-08-24",
       "endDate": "Present",
       "courses": []
     },
     {
-      "institution": "College of Micronesia-FSM",
-      "area": "Computer Information Systems",
+      "institution": "College of Micronesia-FSM, Palikir, Pohnpei",
+      "area": "Computer Information Systems (President's List)",
       "studyType": "A.S.",
       "startDate": "2018-08-15",
       "endDate": "2021-05-15",
@@ -58,24 +114,69 @@
       "summary": "Desktop and network IT support specialist for Hamilton Library desktop systems and patron loaner equipment.",
       "highlights": [
         "Troubleshoot, repair, and maintain desktop PC hardware, software, and peripheral systems for library staff and patrons.",
-        "Configure, deploy, and support loaner devices—including laptops and iPads—assisting students with hardware setups and application troubleshooting.",
-        "Diagnose and resolve local area network (LAN) and connectivity issues to ensure reliable desktop network access."
+        "Image, configure, deploy, and support loaner devices—including laptops and iPads—while adhering to campus IT security and access policies.",
+        "Diagnose and resolve local area network (LAN), IP, and Wi-Fi connectivity issues, escalating infrastructure issues to senior network engineers.",
+        "Manage incoming support tickets, document troubleshooting steps, and provide Tier 1/Tier 2 technical assistance in a high-traffic academic environment."
       ]
     },
     {
       "company": "College of Micronesia-FSM",
       "position": "Information Technology Specialist",
       "website": "http://www.comfsm.edu.fm",
-      "startDate": "2021-05-01",
+      "startDate": "2021-11-01",
       "endDate": "2023-04-30",
       "summary": "Provided hands-on hardware, software, and network infrastructure support across campus facilities and dormitories.",
       "highlights": [
         "Configured, deployed, and mounted outdoor wireless access points across campus buildings and dormitories to expand network coverage.",
         "Executed physical network infrastructure installations, including pulling and terminating cabling and fiber lines.",
-        "Performed technical maintenance, system installations, and network troubleshooting for campus-wide IT systems."
+        "Performed routine server maintenance, operating system deployments, and software installations to ensure reliable campus network uptime.",
+        "Executed hardware diagnostics and component-level electronic repairs on campus workstations and IT equipment while delivering Tier 1/Tier 2 support."
+      ]
+    },
+    {
+      "company": "College of Micronesia-FSM",
+      "position": "IT Support Specialist",
+      "website": "http://www.comfsm.edu.fm",
+      "startDate": "2021-07-01",
+      "endDate": "2021-11-01",
+      "summary": "National Campus, Palikir, Pohnpei — Student device deployment and front-line technical support.",
+      "highlights": [
+        "Coordinated preparation, configuration, and distribution of student laptops funded through the federal CARES Act initiative.",
+        "Provided front-line hardware and software troubleshooting and customer support for students and staff."
+      ]
+    },
+    {
+      "company": "College of Micronesia-FSM",
+      "position": "IT Work-Study Assistant",
+      "website": "http://www.comfsm.edu.fm",
+      "startDate": "2019-01-15",
+      "endDate": "2021-05-15",
+      "summary": "National Campus, Palikir, Pohnpei — Intermittent Semesters (Spring 2019 – Spring 2021).",
+      "highlights": [
+        "Assisted campus computer labs with workstation troubleshooting, software setup, and day-to-day user support."
       ]
     }
-  ], 
+  ],
+  "volunteer": [
+    {
+      "organization": "U.S. Embassy Youth Council Meeting",
+      "position": "Representative",
+      "website": "",
+      "startDate": "2020-01-01",
+      "endDate": "2020-12-31",
+      "summary": "Selected as a youth representative for the U.S. Embassy Youth Council Meeting.",
+      "highlights": []
+    },
+    {
+      "organization": "Youth Council Leadership Program",
+      "position": "Participant",
+      "website": "",
+      "startDate": "2018-01-01",
+      "endDate": "2018-12-31",
+      "summary": "Completed youth leadership development and civic engagement programming.",
+      "highlights": []
+    }
+  ],
   "awards": [
     {
       "title": "Student Employee of the Year",
@@ -84,10 +185,28 @@
       "summary": "Award for outstanding performance and assistance."
     },
     {
+      "title": "FSM National Scholarship",
+      "date": "2024",
+      "awarder": "Federated States of Micronesia",
+      "summary": "Merit and academic scholarship recipient."
+    },
+    {
+      "title": "Pohnpei State Scholarship",
+      "date": "2024",
+      "awarder": "Pohnpei State Government",
+      "summary": "Academic scholarship recipient."
+    },
+    {
       "title": "Employee of the Month",
       "date": "2022-2023",
       "awarder": "COMFSM President",
       "summary": "Award for great performance."
+    },
+    {
+      "title": "President's List",
+      "date": "2021",
+      "awarder": "College of Micronesia-FSM",
+      "summary": "Recognized for academic excellence."
     }
   ],
   "references": [
